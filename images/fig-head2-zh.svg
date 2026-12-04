@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="253" height="200.1" viewBox="0 0 556.3218390804598 440" xml:lang="zh-Hant">
+  <rect width="556.3218390804598" height="440" rx="13" fill="#ddcffa" />
+  <g transform="translate(58.160919540229884 46)">
+    <svg width="440" height="348" viewBox="0 0 220 174">
+      <rect width="220" height="174" fill="#ddcffa" />
+      <g stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M65 18v66h90 M71 69h7l9 -12 7 10 13 -29 11 21 10 -14 10 6 15 -23" />
+        <circle cx="118" cy="59" r="2.6" fill="#ddcffa" />
+        <circle cx="153" cy="28" r="2.8" fill="black" stroke="none" />
+      </g>
+      <text x="110" y="124.6" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">理解訓練與部署期間</text>
+      <text x="110" y="152" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">的行為</text>
+    </svg>
+  </g>
+  <title>理解訓練與部署期間的行為</title>
+  <desc>紫底表頭，圖示為標記資料點的折線圖。</desc>
+</svg>

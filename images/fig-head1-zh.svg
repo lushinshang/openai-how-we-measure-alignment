@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="253" height="200.1" viewBox="0 0 556.3218390804598 440" xml:lang="zh-Hant">
+  <rect width="556.3218390804598" height="440" rx="13" fill="#d1e5fd" />
+  <g transform="translate(58.160919540229884 46)">
+    <svg width="440" height="348" viewBox="0 0 220 174">
+      <rect width="220" height="174" fill="#d1e5fd" />
+      <g stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M74 15h72v72H74z M98 15v72 M122 15v72 M74 39h72 M74 63h72" />
+        <rect x="122" y="39" width="24" height="24" fill="black" stroke="none" />
+        <path d="M80.5 27l3.8 4.2 7.2 -8.5" />
+        <path d="M104.5 27l3.8 4.2 7.2 -8.5" />
+        <path d="M128.5 27l3.8 4.2 7.2 -8.5" />
+        <path d="M80.5 51l3.8 4.2 7.2 -8.5" />
+        <path d="M104.5 51l3.8 4.2 7.2 -8.5" />
+        <path d="M129.5 46.5l9 9m0 -9l-9 9" stroke="#d1e5fd" />
+        <path d="M80.5 75l3.8 4.2 7.2 -8.5" />
+        <path d="M104.5 75l3.8 4.2 7.2 -8.5" />
+        <path d="M128.5 75l3.8 4.2 7.2 -8.5" />
+      </g>
+      <text x="110" y="124.6" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">衡量已知風險：</text>
+      <text x="110" y="152" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">靜態評估</text>
+    </svg>
+  </g>
+  <title>衡量已知風險：靜態評估</title>
+  <desc>藍底表頭，圖示為含勾選與叉記的方格。</desc>
+</svg>

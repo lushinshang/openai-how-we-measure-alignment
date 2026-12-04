@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="253" height="200.1" viewBox="0 0 556.3218390804598 440" xml:lang="zh-Hant">
+  <rect width="556.3218390804598" height="440" rx="13" fill="#f7d1b8" />
+  <g transform="translate(58.160919540229884 46)">
+    <svg width="440" height="348" viewBox="0 0 220 174">
+      <rect width="220" height="174" fill="#f7d1b8" />
+      <g stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <circle cx="71.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="93.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="104.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="115.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="126.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="19.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="30.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="30.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="30.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="30.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="41.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="41.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="41.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="41.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="52.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="52.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="52.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="52.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="63.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="63.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="63.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="63.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="93.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="104.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="115.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="126.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="148.5" cy="74.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="71.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="82.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="93.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="104.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="115.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="126.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <circle cx="137.5" cy="85.5" r="0.95" fill="black" stroke="none" />
+        <g transform="translate(110 47) rotate(45)">
+          <path d="M23.8 -3h23a3 3 0 0 1 0 6h-23" />
+        </g>
+        <circle cx="110" cy="47" r="24" />
+        <circle cx="99" cy="36" r="1.9" fill="black" stroke="none" />
+        <circle cx="121" cy="36" r="1.9" fill="black" stroke="none" />
+        <circle cx="99" cy="58" r="1.9" fill="black" stroke="none" />
+        <circle cx="121" cy="58" r="1.9" fill="black" stroke="none" />
+      </g>
+      <text x="110" y="124.6" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">以對抗稽核</text>
+      <text x="110" y="152" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="600">壓力測試對齊</text>
+    </svg>
+  </g>
+  <title>以對抗稽核壓力測試對齊</title>
+  <desc>橘底表頭，圖示為覆蓋點陣的放大鏡。</desc>
+</svg>
